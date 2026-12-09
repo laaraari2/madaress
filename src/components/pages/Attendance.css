@@ -606,3 +606,170 @@
     padding: 9px;
   }
 }
+
+
+/* Attendance register: consistent, aligned timetable grid */
+.att-page .staff-table-wrap:has(> .att-lesson-table) {
+  border: 1px solid color-mix(in srgb, var(--ink) 9%, var(--line));
+  border-radius: 14px;
+  background: var(--paper);
+  box-shadow: 0 3px 14px color-mix(in srgb, var(--ink) 5%, transparent);
+}
+.att-page .att-lesson-table {
+  width: 100%;
+  max-width: none;
+  min-width: 760px;
+  margin: 0;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--paper);
+}
+.att-page .att-lesson-table th,
+.att-page .att-lesson-table td {
+  box-sizing: border-box;
+  border: 0;
+  border-inline-end: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  text-align: center;
+  vertical-align: middle;
+  overflow-wrap: normal;
+}
+.att-page .att-lesson-table thead th {
+  height: 46px;
+  padding: 9px 8px;
+  background: color-mix(in srgb, var(--accent-soft) 54%, var(--surface-muted));
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 800;
+  white-space: normal;
+}
+.att-page .att-lesson-table thead tr + tr th {
+  height: 38px;
+  background: color-mix(in srgb, var(--surface-muted) 72%, var(--paper));
+  color: var(--muted);
+}
+.att-page .att-lesson-table tbody td {
+  height: 58px;
+  padding: 8px 6px;
+  background: var(--paper);
+  font-size: 12px;
+}
+.att-page .att-lesson-table tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--surface-muted) 48%, var(--paper));
+}
+.att-page .att-lesson-table tbody tr:hover td {
+  background: color-mix(in srgb, var(--accent-soft) 60%, var(--paper));
+}
+.att-page .att-lesson-table thead th:first-child,
+.att-page .att-lesson-table tbody td:first-child {
+  width: 210px;
+  min-width: 210px;
+  text-align: start;
+  padding-inline: 14px;
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 2;
+  background: var(--paper);
+  box-shadow: 1px 0 0 var(--line);
+}
+.att-page .att-lesson-table thead th:first-child {
+  z-index: 4;
+  background: color-mix(in srgb, var(--accent-soft) 54%, var(--surface-muted));
+}
+.att-page .att-lesson-table tbody tr:nth-child(even) td:first-child {
+  background: color-mix(in srgb, var(--surface-muted) 48%, var(--paper));
+}
+.att-page .att-lesson-table tbody tr:hover td:first-child {
+  background: color-mix(in srgb, var(--accent-soft) 60%, var(--paper));
+}
+.att-page .att-lesson-table .att-lesson-cell {
+  padding: 7px 5px;
+}
+.att-page .att-lesson-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 112px);
+  min-width: 76px;
+  min-height: 34px;
+  padding: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 11px;
+  line-height: 1.25;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .16s ease, border-color .16s ease, transform .16s ease;
+}
+.att-page .att-lesson-status:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+.att-page .att-lesson-status:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+.att-page .att-lesson-table .att-subj-code {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  min-height: 24px;
+  padding: 3px 7px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--surface-muted);
+  font-size: 10px;
+  font-weight: 750;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.att-page .att-staff-lesson-table {
+  min-width: 980px;
+}
+.att-page .att-staff-lesson-table thead th:first-child,
+.att-page .att-staff-lesson-table tbody td:first-child {
+  width: 190px;
+  min-width: 190px;
+}
+.att-page .att-staff-lesson-table tbody td {
+  height: 72px;
+}
+.att-page .att-staff-lesson-table .att-action-pills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+.att-page .att-staff-lesson-table .att-action-pills .att-pill-btn {
+  min-height: 30px;
+  padding: 5px 9px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .att-page .att-lesson-table {
+    min-width: 720px;
+  }
+  .att-page .att-lesson-table thead th:first-child,
+  .att-page .att-lesson-table tbody td:first-child {
+    width: 172px;
+    min-width: 172px;
+  }
+  .att-page .att-lesson-status {
+    min-width: 68px;
+    min-height: 36px;
+    font-size: 10px;
+  }
+  .att-page .att-staff-lesson-table {
+    min-width: 940px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .att-page .att-lesson-status {
+    transition: none;
+  }
+}
