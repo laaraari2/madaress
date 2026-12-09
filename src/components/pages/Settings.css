@@ -387,3 +387,292 @@
     transition: none;
   }
 }
+
+
+/* Settings page visual consistency pass */
+.settings-page {
+  padding-top: clamp(22px, 3vw, 34px);
+}
+
+.settings-heading {
+  position: relative;
+  padding: 20px 22px;
+  border: 1px solid color-mix(in srgb, var(--accent) 13%, var(--line));
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 4% 0%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 34%),
+    linear-gradient(120deg, var(--paper), color-mix(in srgb, var(--accent-soft) 32%, var(--paper)));
+}
+
+.settings-heading h1 {
+  letter-spacing: -.025em;
+}
+
+.settings-heading > p,
+.settings-heading p {
+  line-height: 1.75;
+}
+
+.settings-tabs {
+  gap: 8px;
+  padding: 5px 4px 0;
+  border-bottom-color: color-mix(in srgb, var(--line) 75%, transparent);
+}
+
+.settings-tab {
+  min-height: 46px;
+  padding-inline: 16px;
+  border-radius: 10px 10px 0 0;
+}
+
+.settings-tab.active {
+  font-weight: 900;
+}
+
+.identity-card,
+.institution-content,
+.structure-table-panel,
+.pricing-card,
+.document-settings-card,
+.appearance-card {
+  border-radius: 17px;
+  box-shadow: var(--shadow-card);
+}
+
+.identity-card {
+  padding: 19px 22px;
+  background: linear-gradient(115deg, var(--paper), color-mix(in srgb, var(--accent-soft) 20%, var(--paper)));
+}
+
+.identity-mark {
+  border-radius: 16px;
+  box-shadow: 0 5px 14px color-mix(in srgb, var(--ink) 8%, transparent);
+}
+
+.institution-content {
+  padding-block: clamp(20px, 2.5vw, 30px);
+}
+
+.settings-section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.settings-section-heading h2,
+.structure-panel-heading h2,
+.pricing-heading h2,
+.appearance-heading h2 {
+  letter-spacing: -.015em;
+}
+
+.institution-field-group {
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.form-field input,
+.form-field select,
+.add-record-form input,
+.add-record-form select,
+.document-settings-controls .form-field select,
+.document-requirement-row .form-field input,
+.pricing-input-wrap input,
+.service-price-field input {
+  min-height: 44px;
+  border-radius: 11px;
+}
+
+.primary-button,
+.secondary-button {
+  min-height: 43px;
+  border-radius: 11px;
+}
+
+.structure-tab,
+.document-type-tab {
+  min-height: 41px;
+  border-radius: 10px;
+}
+
+.structure-table-panel,
+.pricing-card,
+.document-settings-card,
+.appearance-card {
+  padding: clamp(17px, 2.4vw, 26px);
+}
+
+.structure-table-panel {
+  overflow: hidden;
+}
+
+.settings-table th {
+  background: color-mix(in srgb, var(--accent-soft) 42%, var(--paper));
+  color: var(--accent-strong);
+  font-weight: 850;
+}
+
+.settings-table tbody tr {
+  transition: background-color .15s ease;
+}
+
+.settings-table tbody tr:hover {
+  background: color-mix(in srgb, var(--accent-soft) 28%, transparent);
+}
+
+.record-action {
+  min-height: 33px;
+  border-radius: 8px;
+}
+
+.pricing-registration,
+.service-card,
+.timetable-days-fieldset,
+.document-settings-controls {
+  border-radius: 14px;
+}
+
+.pricing-cycle-group,
+.class-cycle-group,
+.class-level-group {
+  border-radius: 13px;
+}
+
+.pricing-cycle-toggle,
+.class-cycle-toggle,
+.class-level-toggle {
+  min-height: 58px;
+  padding-inline: 18px;
+}
+
+.pricing-row {
+  min-height: 88px;
+}
+
+.timetable-setting-day {
+  min-height: 46px;
+  border-radius: 11px;
+  transition: border-color .16s ease, background .16s ease, transform .16s ease;
+}
+
+.timetable-setting-day:hover {
+  border-color: color-mix(in srgb, var(--accent) 38%, var(--line));
+  background: color-mix(in srgb, var(--accent-soft) 32%, var(--paper));
+}
+
+.timetable-period-row {
+  border-radius: 13px;
+}
+
+.document-requirement-row {
+  border-radius: 13px;
+}
+
+.mode-option,
+.palette-option {
+  min-height: 70px;
+  border-radius: 14px;
+}
+
+.palette-swatch {
+  border-radius: 11px;
+}
+
+.system-identity {
+  border-radius: 14px;
+}
+
+.settings-page button:focus-visible,
+.settings-page input:focus-visible,
+.settings-page select:focus-visible {
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .settings-page {
+    padding: 18px 14px 30px;
+  }
+
+  .settings-heading {
+    padding: 17px;
+    border-radius: 15px;
+  }
+
+  .settings-tabs {
+    gap: 5px;
+  }
+
+  .settings-tab {
+    min-height: 42px;
+    padding-inline: 12px;
+  }
+
+  .identity-card {
+    padding: 15px;
+    border-radius: 15px;
+  }
+
+  .institution-field-group {
+    padding: 15px;
+    border-radius: 13px;
+  }
+
+  .structure-table-panel,
+  .pricing-card,
+  .document-settings-card,
+  .appearance-card {
+    border-radius: 14px;
+  }
+
+  .pricing-cycle-toggle,
+  .class-cycle-toggle,
+  .class-level-toggle {
+    min-height: 52px;
+    padding-inline: 12px;
+  }
+
+  .timetable-settings-days {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 420px) {
+  .settings-heading {
+    padding: 15px 13px;
+  }
+
+  .settings-heading h1 {
+    font-size: 22px;
+  }
+
+  .identity-card {
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 11px;
+  }
+
+  .identity-mark {
+    width: 52px;
+    height: 52px;
+  }
+
+  .logo-actions {
+    gap: 6px;
+  }
+
+  .logo-upload-button,
+  .logo-remove-button {
+    min-height: 34px;
+    padding-inline: 8px;
+  }
+
+  .timetable-settings-days {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .settings-table tbody tr,
+  .timetable-setting-day {
+    transition: none;
+  }
+}
