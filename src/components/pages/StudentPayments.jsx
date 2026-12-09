@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { deleteStudentPayment, fetchStudentPayments, recordStudentPayment } from '../../data/paymentsApi'
+import Icon from '../ui/Icon'
 import './StudentPayments.css'
 
 const PRICE_REGISTRATION_KEY = 'institution-registration-fee'
@@ -561,8 +562,8 @@ export default function StudentPayments({
                           <td><strong><bdi dir="ltr">{formatMoney(p.amountPaid)}</bdi> {t.currency}</strong></td>
                           <td>
                             <div className="pay-row-actions">
-                              <button type="button" onClick={() => printExistingPayment(p)}>{t.printAction}</button>
-                              <button type="button" className="is-delete" onClick={() => handleDeletePayment(p.id)}>{t.deleteAction}</button>
+                              <button type="button" title={t.printAction} aria-label={t.printAction} onClick={() => printExistingPayment(p)}><Icon name="print" size={17} /></button>
+                              <button type="button" className="is-delete" title={t.deleteAction} aria-label={t.deleteAction} onClick={() => handleDeletePayment(p.id)}><Icon name="trash" size={17} /></button>
                             </div>
                           </td>
                         </tr>
