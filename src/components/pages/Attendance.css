@@ -570,3 +570,39 @@
   }
 }
 
+/* Narrow-phone attendance refinements */
+@media (max-width: 420px) {
+  .att-page {
+    padding-inline: 9px;
+  }
+
+  .att-header {
+    padding: 13px;
+  }
+
+  .att-header .staff-header-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .att-header .staff-header-actions > * {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .att-dossier-header {
+    flex-direction: column;
+  }
+
+  .att-dossier-totals {
+    gap: 6px;
+  }
+
+  .att-dossier-totals div {
+    padding: 8px 6px;
+  }
+
+  .att-card {
+    padding: 9px;
+  }
+}
