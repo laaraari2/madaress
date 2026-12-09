@@ -1027,3 +1027,80 @@ html[dir="rtl"] .student-list-table tbody tr:hover td:first-child { box-shadow: 
   }
 }
 
+
+
+
+/* Unified data-table system — shared visual language across all directory and report tables */
+:is(.student-list-table, .staff-table, .att-table, .finance-table, .pay-history-table, .att-lesson-table, .att-staff-lesson-table, .att-dossier-table) {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid color-mix(in srgb, var(--ink) 9%, var(--line));
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 3px 14px color-mix(in srgb, var(--ink) 5%, transparent);
+  font-variant-numeric: tabular-nums;
+}
+:is(.student-list-table, .staff-table, .att-table, .finance-table, .pay-history-table, .att-lesson-table, .att-staff-lesson-table, .att-dossier-table) thead th {
+  min-height: 48px;
+  padding: 13px 15px;
+  background: color-mix(in srgb, var(--accent-soft) 52%, var(--surface-muted));
+  color: var(--ink);
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 18%, var(--line));
+  font-size: 11.5px;
+  line-height: 1.5;
+  font-weight: 800;
+  text-align: center;
+  white-space: nowrap;
+}
+:is(.student-list-table, .staff-table, .att-table, .finance-table, .pay-history-table, .att-lesson-table, .att-staff-lesson-table, .att-dossier-table) tbody td {
+  padding: 13px 15px;
+  min-height: 54px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 12.5px;
+  line-height: 1.55;
+  vertical-align: middle;
+  transition: background-color .16s ease;
+}
+:is(.student-list-table, .staff-table, .att-table, .finance-table, .pay-history-table, .att-lesson-table, .att-staff-lesson-table, .att-dossier-table) tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--surface-muted) 55%, var(--paper));
+}
+:is(.student-list-table, .staff-table, .att-table, .finance-table, .pay-history-table, .att-lesson-table, .att-staff-lesson-table, .att-dossier-table) tbody tr:hover td {
+  background: color-mix(in srgb, var(--accent-soft) 62%, var(--paper));
+}
+:is(.student-list-table, .staff-table, .att-table, .finance-table, .pay-history-table, .att-lesson-table, .att-staff-lesson-table, .att-dossier-table) tbody tr:last-child td {
+  border-bottom: 0;
+}
+:is(.student-list-table, .staff-table, .att-table, .finance-table, .pay-history-table, .att-lesson-table, .att-staff-lesson-table, .att-dossier-table) :is(button, a):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 7px;
+}
+:is(.staff-table-wrap, .finance-table-wrap, .pay-history-wrap, .student-list-scroll, .att-page .staff-table-wrap) {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--accent) 38%, var(--line)) transparent;
+}
+@media (max-width: 760px) {
+  :is(.student-list-table, .staff-table, .att-table, .finance-table, .pay-history-table, .att-lesson-table, .att-staff-lesson-table, .att-dossier-table) thead th {
+    padding: 11px 10px;
+    font-size: 10.5px;
+  }
+  :is(.student-list-table, .staff-table, .att-table, .finance-table, .pay-history-table, .att-lesson-table, .att-staff-lesson-table, .att-dossier-table) tbody td {
+    padding: 11px 10px;
+    font-size: 11.5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.student-list-table, .staff-table, .att-table, .finance-table, .pay-history-table, .att-lesson-table, .att-staff-lesson-table, .att-dossier-table) tbody td {
+    transition: none;
+  }
+}
