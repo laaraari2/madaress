@@ -162,3 +162,53 @@ button:disabled, input:disabled, select:disabled { cursor: not-allowed; }
 @media (min-width: 761px) {
   .app-shell.sidebar-collapsed { grid-template-columns: 76px minmax(0, 1fr); }
 }
+
+
+/* Consistent icon-only actions inside data tables */
+:is(.student-list-table, .staff-table, .finance-table, .pay-history-table) :is(.student-table-actions, .staff-row-actions, .pay-row-actions) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+:is(.student-list-table, .staff-table, .finance-table, .pay-history-table) :is(.student-action-button, .staff-row-actions button, .pay-row-actions button) {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  min-width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface-muted);
+  color: var(--muted);
+  line-height: 1;
+  transition: color .16s ease, background-color .16s ease, border-color .16s ease, transform .16s ease, box-shadow .16s ease;
+}
+:is(.student-list-table, .staff-table, .finance-table, .pay-history-table) :is(.student-action-button, .staff-row-actions button, .pay-row-actions button):hover:not(:disabled) {
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 32%, var(--line));
+  transform: translateY(-1px);
+}
+:is(.student-list-table, .staff-table, .finance-table, .pay-history-table) :is(.student-action-button.delete, .staff-row-actions button.is-delete, .pay-row-actions button.is-delete) {
+  color: var(--danger-text);
+  background: var(--danger-bg);
+  border-color: color-mix(in srgb, var(--danger) 20%, var(--line));
+}
+:is(.student-list-table, .staff-table, .finance-table, .pay-history-table) :is(.student-action-button.delete, .staff-row-actions button.is-delete, .pay-row-actions button.is-delete):hover:not(:disabled) {
+  color: var(--danger-text);
+  background: color-mix(in srgb, var(--danger) 14%, var(--paper));
+  border-color: var(--danger);
+}
+:is(.student-list-table, .staff-table, .finance-table, .pay-history-table) :is(.student-action-button, .staff-row-actions button, .pay-row-actions button):focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  outline-offset: 2px;
+}
+@media (max-width: 760px) {
+  :is(.student-list-table, .staff-table, .finance-table, .pay-history-table) :is(.student-action-button, .staff-row-actions button, .pay-row-actions button) {
+    width: 36px;
+    min-width: 36px;
+    height: 36px;
+  }
+}
