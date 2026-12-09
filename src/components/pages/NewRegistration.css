@@ -1092,3 +1092,197 @@
     color: #475569;
   }
 }
+
+/* Registration page visual polish — presentation only. */
+.registration-page {
+  padding-top: 22px;
+}
+
+.registration-page .students-page-heading {
+  padding: 18px 22px;
+  margin-bottom: 18px;
+  border: 1px solid color-mix(in srgb, var(--accent) 17%, var(--line));
+  border-radius: var(--radius-panel);
+  background: linear-gradient(112deg,
+    color-mix(in srgb, var(--accent-soft) 68%, var(--paper)) 0%,
+    var(--paper) 76%);
+  box-shadow: var(--shadow-card);
+}
+
+.registration-page .students-heading-copy h1 {
+  letter-spacing: -.025em;
+}
+
+.registration-layout {
+  align-items: start;
+  gap: 18px;
+}
+
+.registration-main {
+  min-width: 0;
+  gap: 16px;
+}
+
+.reg-card,
+.reg-summary-card,
+.reg-family-banner {
+  border: 1px solid color-mix(in srgb, var(--ink) 7%, var(--line));
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.reg-card {
+  padding: 19px;
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.reg-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 19%, var(--line));
+  box-shadow: var(--shadow-card-hover);
+}
+
+.reg-card-head {
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 17px;
+  border-bottom: 1px solid var(--line);
+}
+
+.reg-step-badge {
+  box-shadow: 0 3px 9px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+.reg-field input,
+.reg-field select,
+.reg-field textarea {
+  border-radius: var(--radius-control);
+  transition: border-color .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+.reg-field input:focus,
+.reg-field select:focus,
+.reg-field textarea:focus {
+  outline: 0;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.reg-type-first-card {
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.reg-type-pill,
+.reg-period-chip,
+.reg-mode-tab {
+  transition: color .15s ease, background .15s ease, border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+
+.reg-type-pill:hover,
+.reg-period-chip:hover {
+  transform: translateY(-1px);
+  border-color: color-mix(in srgb, var(--accent) 35%, var(--line));
+}
+
+.reg-family-banner {
+  padding: 17px 19px;
+}
+
+.reg-family-chip {
+  border-radius: 12px;
+}
+
+.reg-services-grid {
+  gap: 10px;
+}
+
+.reg-service-tile {
+  border-radius: 13px;
+  transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+}
+
+.reg-service-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+}
+
+.registration-summary {
+  align-self: start;
+}
+
+.reg-summary-card {
+  padding: 18px;
+  background: var(--paper);
+}
+
+.reg-summary-card h3 {
+  letter-spacing: -.015em;
+}
+
+.reg-summary-student {
+  border-radius: 12px;
+}
+
+.reg-summary-total {
+  border-radius: 13px;
+}
+
+.reg-summary-actions button,
+.registration-page .students-save-button,
+.registration-page .students-cancel-button {
+  min-height: 42px;
+  border-radius: var(--radius-control);
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+.reg-summary-actions button:hover,
+.registration-page .students-save-button:hover,
+.registration-page .students-cancel-button:hover {
+  transform: translateY(-1px);
+}
+
+.registration-page :is(button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 1020px) {
+  .registration-layout {
+    gap: 14px;
+  }
+}
+
+@media (max-width: 640px) {
+  .registration-page .students-page-heading {
+    padding: 15px;
+    border-radius: var(--radius-card);
+  }
+  .reg-card {
+    padding: 15px;
+  }
+  .reg-card-head {
+    align-items: flex-start;
+  }
+  .reg-family-banner {
+    padding: 14px;
+  }
+  .reg-summary-card {
+    padding: 15px;
+  }
+}
+
+@media print {
+  .registration-page .students-page-heading {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .reg-card,
+  .reg-summary-card,
+  .reg-family-banner {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
+
