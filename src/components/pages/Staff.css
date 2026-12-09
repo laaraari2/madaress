@@ -1362,3 +1362,51 @@
     transition: none;
   }
 }
+
+/* Narrow-phone staff refinements */
+@media (max-width: 420px) {
+  .staff-page {
+    padding-inline: 9px;
+  }
+
+  .staff-header {
+    padding: 13px;
+  }
+
+  .staff-header-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .staff-header-actions > button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .staff-profile-hero {
+    padding: 14px;
+  }
+
+  .staff-profile-hero-main {
+    flex-wrap: wrap;
+  }
+
+  .staff-profile-kpis {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-tabs {
+    gap: 5px;
+    padding: 5px;
+  }
+
+  .profile-tab {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .staff-assignments-box,
+  .staff-absence-form {
+    padding: 11px;
+  }
+}
