@@ -171,3 +171,50 @@ html[dir="rtl"] .topbar-user {
   .search-box input { font-size: 10px; }
   .locale-toggle span { min-width: 26px; }
 }
+
+/* Compact header layout for narrow phones */
+@media (max-width: 420px) {
+  .topbar {
+    gap: 4px;
+    padding-inline: 6px;
+  }
+
+  .topbar-context {
+    gap: 4px;
+  }
+
+  .topbar-brand {
+    gap: 5px;
+  }
+
+  .topbar-user {
+    gap: 3px;
+    padding: 2px 3px;
+    border-color: transparent;
+    background: transparent;
+  }
+
+  .topbar-user-role {
+    display: none;
+  }
+
+  .topbar-logout {
+    height: 27px;
+    padding-inline: 6px;
+    font-size: 10px;
+  }
+
+  .top-actions {
+    gap: 4px;
+  }
+
+  .locale-toggle {
+    height: 33px;
+    padding: 2px;
+  }
+
+  .locale-toggle span {
+    min-width: 23px;
+    height: 27px;
+  }
+}
