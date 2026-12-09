@@ -404,3 +404,40 @@
   }
 }
 
+/* Narrow-phone finance refinements */
+@media (max-width: 420px) {
+  .finance-page {
+    padding-inline: 9px;
+  }
+
+  .finance-heading {
+    padding: 13px;
+  }
+
+  .finance-heading-controls {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .finance-heading-controls > button,
+  .finance-period-picker,
+  .finance-period-picker select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .finance-methods-strip {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .finance-methods-strip .is-net {
+    margin-inline-start: 0;
+    justify-self: start;
+  }
+
+  .finance-toolbar {
+    padding: 11px;
+  }
+}
