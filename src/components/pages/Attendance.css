@@ -773,3 +773,67 @@
     transition: none;
   }
 }
+
+
+/* Keep timetable headings readable and give lesson columns equal room. */
+.att-page .att-lesson-table {
+  min-width: 900px;
+}
+.att-page .att-lesson-table thead th.att-th-time {
+  min-width: 0;
+  padding: 7px 3px;
+  white-space: normal !important;
+  overflow: hidden;
+}
+.att-page .att-time-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  width: 100%;
+  max-width: 100%;
+  direction: ltr !important;
+  text-align: center;
+  white-space: normal;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+.att-page .att-time-label > span {
+  display: block;
+  max-width: 100%;
+  direction: ltr !important;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: clip;
+}
+.att-page .att-lesson-table thead th:first-child,
+.att-page .att-lesson-table tbody td:first-child {
+  width: 176px;
+  min-width: 176px;
+  max-width: 176px;
+}
+.att-page .att-staff-lesson-table {
+  min-width: 1040px;
+}
+.att-page .att-staff-lesson-table thead th:first-child,
+.att-page .att-staff-lesson-table tbody td:first-child {
+  width: 176px;
+  min-width: 176px;
+  max-width: 176px;
+}
+@media (max-width: 760px) {
+  .att-page .att-lesson-table {
+    min-width: 820px;
+  }
+  .att-page .att-lesson-table thead th:first-child,
+  .att-page .att-lesson-table tbody td:first-child,
+  .att-page .att-staff-lesson-table thead th:first-child,
+  .att-page .att-staff-lesson-table tbody td:first-child {
+    width: 150px;
+    min-width: 150px;
+    max-width: 150px;
+  }
+}
