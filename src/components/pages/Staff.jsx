@@ -16,6 +16,7 @@ import {
   upsertStaffDocument,
 } from '../../data/staffApi'
 import StaffProfile from './StaffProfile'
+import Icon from '../ui/Icon'
 import './Staff.css'
 
 const PAYROLL_PERIODS = [
@@ -1654,7 +1655,7 @@ export default function Staff({ locale, userRole = 'director', initialSearch = '
                         <td>
                           <div className="staff-row-actions">
                             <button type="button" onClick={() => triggerPrintReceipt(entry)}>{t.payroll.print}</button>
-                            <button type="button" className="is-delete" onClick={() => handleDeletePayrollEntry(entry.id)}>{t.delete}</button>
+                            <button type="button" className="is-delete" title={t.delete} aria-label={t.delete} onClick={() => handleDeletePayrollEntry(entry.id)}><Icon name="trash" size={17} /></button>
                           </div>
                         </td>
                       </tr>
@@ -1814,10 +1815,10 @@ export default function Staff({ locale, userRole = 'director', initialSearch = '
                         </td>
                         <td>
                           <div className="staff-row-actions">
-                            <button type="button" className="is-primary" onClick={() => openProfile(member.id)}>{t.open}</button>
-                            <button type="button" onClick={() => openEditModal(member)}>{t.edit}</button>
+                            <button type="button" className="is-primary" title={t.open} aria-label={t.open} onClick={() => openProfile(member.id)}><Icon name="eye" size={17} /></button>
+                            <button type="button" title={t.edit} aria-label={t.edit} onClick={() => openEditModal(member)}><Icon name="edit" size={17} /></button>
                             {!isSecretary && (
-                              <button type="button" className="is-delete" onClick={() => handleDeleteStaff(member.id)}>{t.delete}</button>
+                              <button type="button" className="is-delete" title={t.delete} aria-label={t.delete} onClick={() => handleDeleteStaff(member.id)}><Icon name="trash" size={17} /></button>
                             )}
                           </div>
                         </td>
