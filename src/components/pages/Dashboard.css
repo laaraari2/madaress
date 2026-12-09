@@ -249,3 +249,193 @@ tbody tr:last-child td { border-bottom: 0; }
   .students-panel .panel-heading h2 { max-width: 65%; }
   .welcome-meta span:last-child { display: none; }
 }
+
+
+/* Dashboard visual refinement — preserves the existing structure and behavior */
+.dashboard {
+  padding-top: 28px;
+  padding-bottom: 48px;
+}
+
+.welcome-banner {
+  min-height: 148px;
+  padding: 26px 30px;
+  border: 1px solid color-mix(in srgb, #fff 18%, transparent);
+  box-shadow: 0 16px 38px color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.welcome-copy p {
+  letter-spacing: .045em;
+  text-transform: uppercase;
+}
+
+.welcome-copy h1 {
+  letter-spacing: -.025em;
+}
+
+.welcome-institution-mark {
+  width: 66px;
+  height: 66px;
+  flex-basis: 66px;
+  border-radius: 18px;
+}
+
+.metrics-grid {
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.metric-card {
+  min-height: 108px;
+  position: relative;
+  overflow: hidden;
+  border-radius: calc(var(--radius-card) + 2px);
+  padding: 18px;
+}
+
+.metric-card::after {
+  content: '';
+  position: absolute;
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  inset-inline-end: -34px;
+  inset-block-end: -48px;
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+  pointer-events: none;
+}
+
+.metric-card:hover {
+  transform: translateY(-3px);
+}
+
+.metric-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+}
+
+.metric-card span {
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.metric-card strong {
+  font-size: 28px;
+}
+
+.dashboard-main-grid {
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.panel {
+  border-radius: calc(var(--radius-card) + 2px);
+  transition: box-shadow .18s ease, border-color .18s ease;
+}
+
+.distribution-panel,
+.follow-panel {
+  min-height: 264px;
+  padding: 22px 24px;
+}
+
+.panel-heading h2 {
+  letter-spacing: -.015em;
+}
+
+.distribution-chart {
+  gap: 16px;
+  margin-top: 26px;
+}
+
+.distribution-track {
+  height: 11px;
+}
+
+.distribution-track i {
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 24%, transparent);
+}
+
+.follow-row {
+  min-height: 61px;
+  padding-inline: 8px;
+}
+
+.follow-row:focus-visible,
+.text-button:focus-visible {
+  outline-color: var(--accent);
+}
+
+.students-panel {
+  padding: 22px 24px 12px;
+}
+
+.table-wrap {
+  margin-top: 16px;
+}
+
+thead {
+  background: var(--surface-muted);
+}
+
+th:first-child {
+  border-start-start-radius: 9px;
+}
+
+th:last-child {
+  border-start-end-radius: 9px;
+}
+
+td {
+  height: 62px;
+}
+
+.student-cell strong {
+  font-weight: 700;
+}
+
+.status-pill {
+  min-height: 27px;
+  padding-inline: 11px;
+}
+
+.dashboard-state {
+  border-radius: calc(var(--radius-card) + 2px);
+}
+
+@media (max-width: 760px) {
+  .dashboard {
+    padding-top: 18px;
+  }
+  .welcome-banner {
+    padding: 19px;
+  }
+  .welcome-institution-mark {
+    width: 50px;
+    height: 50px;
+    flex-basis: 50px;
+    border-radius: 13px;
+  }
+  .distribution-panel,
+  .follow-panel {
+    padding: 17px;
+  }
+  .students-panel {
+    padding: 17px 15px 9px;
+  }
+}
+
+@media (max-width: 520px) {
+  .metric-card {
+    min-height: 84px;
+  }
+  .metric-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+  }
+  .metric-card strong {
+    font-size: 21px;
+  }
+}
