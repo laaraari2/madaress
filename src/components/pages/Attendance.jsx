@@ -342,7 +342,7 @@ export default function Attendance({ locale, initialSearch = '', initialTab = 's
         { header: '#', width: 6 },
         { header: t.cols.name, width: 28 },
         ...lessonSlots.map((slot) => ({
-          header: `${getTimetableSlotLabel(slot.slotIndex, data.timetableSchedule)}\n${slot.subjectCode || slot.subjectName}`,
+          header: `$<span className="att-time-label" dir="ltr">{getTimetableSlotLabel(slot.slotIndex, data.timetableSchedule).split(' - ').map((part, index) => <span key={index}>{part}</span>)}</span>\n${slot.subjectCode || slot.subjectName}`,
           width: 16,
         })),
       ]
@@ -948,7 +948,7 @@ export default function Attendance({ locale, initialSearch = '', initialTab = 's
                   <th rowSpan={2}>{t.cols.name}</th>
                   {activeTimeSlots.map((ts) => (
                     <th key={`t-time-${ts.id}`} dir="ltr" className="att-th-time">
-                      {getTimetableSlotLabel(ts.id, data.timetableSchedule)}
+                      <span className="att-time-label" dir="ltr">{getTimetableSlotLabel(ts.id, data.timetableSchedule).split(' - ').map((part, index) => <span key={index}>{part}</span>)}</span>
                     </th>
                   ))}
                   <th rowSpan={2}>{isAr ? 'حصص العمل للشهر' : 'Périodes travaillées ce mois'}</th>
