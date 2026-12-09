@@ -981,7 +981,7 @@ export default function Finance({ locale }) {
                       <td className="no-print">
                         <div className="pay-row-actions">
                           <button type="button" onClick={() => triggerReceiptPrint(p)}>{t.print}</button>
-                          <button type="button" className="is-delete" onClick={() => handleDeletePayment(p)}>{t.delete}</button>
+                          <button type="button" className="is-delete" title={t.delete} aria-label={t.delete} onClick={() => handleDeletePayment(p)}><Icon name="trash" size={17} /></button>
                         </div>
                       </td>
                     </tr>
@@ -1017,7 +1017,7 @@ export default function Finance({ locale }) {
                     <td dir="ltr"><strong>{formatMoney(item.amount)} {t.currency}</strong></td>
                     <td className="no-print">
                       <div className="pay-row-actions">
-                        <button type="button" className="is-delete" onClick={() => handleDeleteExpense(item.id)}>{t.delete}</button>
+                        <button type="button" className="is-delete" title={t.delete} aria-label={t.delete} onClick={() => handleDeleteExpense(item.id)}><Icon name="trash" size={17} /></button>
                       </div>
                     </td>
                   </tr>
