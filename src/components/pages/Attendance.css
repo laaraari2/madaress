@@ -431,3 +431,142 @@
     width: 150px;
   }
 }
+
+/* Visual refinement: attendance workspace follows the dashboard visual language. */
+.att-page {
+  max-width: 1440px;
+  margin-inline: auto;
+  gap: 16px;
+  padding: 24px clamp(20px, 2.8vw, 40px) 40px;
+}
+
+.att-header {
+  position: relative;
+  overflow: hidden;
+  min-height: 82px;
+  padding: 18px 22px;
+  border-color: color-mix(in srgb, var(--accent) 17%, var(--line));
+  border-radius: var(--radius-panel);
+  background: linear-gradient(112deg,
+    color-mix(in srgb, var(--accent-soft) 72%, var(--paper)) 0%,
+    var(--paper) 72%);
+  box-shadow: var(--shadow-card);
+}
+
+.att-header::after {
+  content: "";
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  inset-inline-end: 18%;
+  inset-block-start: -106px;
+  border: 20px solid color-mix(in srgb, var(--accent) 6%, transparent);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.att-header > * {
+  position: relative;
+  z-index: 1;
+}
+
+.att-header h1 {
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  letter-spacing: -.025em;
+}
+
+.att-kpis .staff-summary-tile {
+  min-height: 82px;
+  padding: 14px 16px;
+  border: 1px solid color-mix(in srgb, var(--ink) 7%, var(--line));
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.att-kpis .staff-summary-tile:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--accent) 24%, var(--line));
+  box-shadow: var(--shadow-card-hover);
+}
+
+.att-card {
+  padding: 16px;
+  gap: 14px;
+  border-color: color-mix(in srgb, var(--ink) 7%, var(--line));
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.att-page .staff-toolbar {
+  border-color: var(--line);
+  border-radius: var(--radius-control);
+  background: color-mix(in srgb, var(--surface-muted) 72%, var(--paper));
+}
+
+.att-page .staff-table-wrap {
+  border-radius: var(--radius-card);
+  box-shadow: none;
+}
+
+.att-table {
+  border-spacing: 3px;
+}
+
+.att-table th {
+  background: color-mix(in srgb, var(--accent-soft) 54%, var(--surface-muted));
+}
+
+.att-date-input,
+.att-pill-btn {
+  border-radius: var(--radius-control);
+}
+
+.att-date-input:focus-visible {
+  outline: 0;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.att-dossier {
+  border-color: var(--line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+@media (max-width: 760px) {
+  .att-page {
+    padding: 18px 14px 32px;
+    gap: 13px;
+  }
+  .att-header {
+    padding: 16px;
+    border-radius: var(--radius-card);
+  }
+  .att-header .staff-header-actions {
+    width: 100%;
+  }
+  .att-header .staff-header-actions > * {
+    flex: 1 1 auto;
+  }
+  .att-card {
+    padding: 12px;
+  }
+}
+
+@media print {
+  .att-page {
+    max-width: none;
+    padding: 0;
+  }
+  .att-header {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .att-header::after {
+    display: none;
+  }
+}
+
