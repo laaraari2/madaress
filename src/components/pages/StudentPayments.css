@@ -1,0 +1,385 @@
+.student-payments-card {
+  margin-top: 0;
+  border: 1px solid color-mix(in srgb, var(--ink) 8%, var(--line));
+  border-radius: 18px;
+  background: var(--paper);
+  padding: 24px 26px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, .065), 0 1px 3px rgba(15, 23, 42, .04);
+}
+
+.student-payments-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.student-payments-head h2 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.student-payments-head p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.student-payments-totals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pay-kpi {
+  min-width: 148px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-muted);
+}
+
+.pay-kpi span,
+.pay-kpi strong {
+  display: block;
+}
+
+.pay-kpi span {
+  font-size: 10.5px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.pay-kpi strong {
+  margin-top: 3px;
+  font-size: 14px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.pay-kpi strong.is-paid {
+  color: var(--success-text);
+}
+
+.pay-discount-banner {
+  margin-bottom: 14px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.pay-registration-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.pay-registration-bar .pay-period-amounts {
+  margin-top: 0;
+  text-align: end;
+}
+
+.pay-periods-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.pay-period-card {
+  text-align: start;
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-muted);
+  color: var(--ink);
+  transition: border-color .15s ease, background-color .15s ease, transform .14s ease, box-shadow .15s ease;
+}
+
+.pay-period-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  background: var(--paper);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, .06);
+}
+
+.pay-period-card.status-paid {
+  background: color-mix(in srgb, var(--success-bg) 55%, var(--paper));
+  border-color: var(--success-line);
+}
+
+.pay-period-card.is-selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+
+.pay-period-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.pay-period-top strong {
+  font-size: 11.5px;
+  font-weight: 800;
+}
+
+.pay-status-pill {
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.pay-status-pill.paid {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.pay-status-pill.partial {
+  background: var(--warning-bg);
+  color: var(--warning-text);
+}
+
+.pay-status-pill.unpaid {
+  background: var(--paper);
+  color: var(--muted);
+  border: 1px solid var(--line);
+}
+
+.pay-period-amounts {
+  margin-top: 6px;
+}
+
+.pay-period-amounts span {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.pay-period-amounts small {
+  display: block;
+  margin-top: 2px;
+  font-size: 10.5px;
+  color: var(--warning-text);
+  font-weight: 800;
+}
+
+.pay-action-panel {
+  margin-top: 16px;
+  padding: 18px;
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--line));
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--accent-soft) 35%, var(--paper));
+  box-shadow: 0 6px 20px color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.pay-action-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.pay-action-head strong {
+  font-size: 13px;
+}
+
+.pay-action-head span {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--accent-strong);
+  font-variant-numeric: tabular-nums;
+}
+
+.pay-clear-btn {
+  margin-inline-start: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--muted);
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.pay-action-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.pay-action-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pay-action-grid label span {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--muted);
+}
+
+.pay-action-grid input,
+.pay-action-grid select {
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--field-bg);
+  color: var(--ink);
+  padding: 0 10px;
+  font-size: 12.5px;
+}
+
+.pay-notes-field {
+  grid-column: 1 / -1;
+}
+
+.pay-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.pay-history-section {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.pay-history-section h3 {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.pay-history-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.pay-history-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  background: var(--paper);
+}
+
+.pay-history-table th {
+  height: 42px;
+  padding: 0 12px;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--accent-soft) 45%, var(--surface-muted));
+  border-bottom: 1px solid var(--line);
+}
+
+.pay-history-table td {
+  height: 50px;
+  padding: 0 12px;
+  text-align: center;
+  font-size: 12.5px;
+  border-bottom: 1px solid var(--line);
+}
+
+.pay-history-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.pay-history-table tbody tr:hover td {
+  background: color-mix(in srgb, var(--accent-soft) 40%, var(--paper));
+}
+
+.pay-row-actions {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.pay-row-actions button {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--accent-strong);
+  padding: 4px 8px;
+  font-size: 10.5px;
+  font-weight: 800;
+}
+
+.pay-row-actions button.is-delete {
+  color: var(--danger-text);
+  background: var(--danger-bg);
+  border-color: transparent;
+}
+
+.pay-print-receipt {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .pay-periods-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .student-payments-card {
+    padding: 16px 14px;
+  }
+  .pay-periods-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pay-action-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .pay-action-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .student-payments-card {
+    display: none !important;
+  }
+  body.printing-payment-receipt .student-profile-card,
+  body.printing-payment-receipt .student-documents-card,
+  body.printing-payment-receipt .students-page-heading,
+  body.printing-payment-receipt .student-profile-print-identity {
+    display: none !important;
+  }
+  body.printing-payment-receipt .pay-print-receipt {
+    display: block !important;
+    background: #fff;
+    color: #141c2e;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 20px 24px;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+}

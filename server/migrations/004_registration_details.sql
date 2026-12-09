@@ -1,0 +1,5 @@
+ALTER TABLE students ADD COLUMN emergency_phone TEXT NOT NULL DEFAULT '';
+ALTER TABLE students ADD COLUMN address TEXT NOT NULL DEFAULT '';
+ALTER TABLE students ADD COLUMN notes TEXT NOT NULL DEFAULT '';
+
+ALTER TABLE student_enrollments ADD COLUMN services_json TEXT NOT NULL DEFAULT '[]';

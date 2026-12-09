@@ -1,0 +1,433 @@
+.att-page {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.att-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  background: linear-gradient(135deg, var(--paper) 0%, color-mix(in srgb, var(--accent-soft) 55%, var(--paper)) 100%);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow-card);
+}
+
+.att-header h1 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.att-header p {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.att-date-input {
+  height: 36px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--field-bg);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.att-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.att-kpis .staff-summary-tile {
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+
+.att-kpis .staff-summary-meta span {
+  font-size: 0.78rem;
+}
+
+.att-kpis .staff-summary-meta strong {
+  font-size: 1.2rem;
+}
+
+.att-kpis .staff-summary-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  font-size: 1rem;
+}
+
+.att-card {
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px;
+  box-shadow: var(--shadow-card);
+  display: grid;
+  gap: 10px;
+}
+
+.att-page .staff-table-wrap {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+  scrollbar-width: thin;
+}
+
+.att-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: separate;
+  border-spacing: 2px;
+  font-size: 0.84rem;
+}
+
+.att-table th {
+  background: var(--surface-muted);
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  padding: 7px 6px;
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+}
+
+.att-table td {
+  padding: 6px 7px;
+  text-align: center;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--paper);
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+
+.att-table tbody tr:hover td {
+  background: var(--hover-bg);
+}
+
+.att-type-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.att-lesson-table th,
+.att-lesson-table td {
+  padding: 5px 4px;
+  font-size: 0.8rem;
+}
+
+.att-lesson-table {
+  width: 100%;
+  max-width: 900px;
+  min-width: 680px;
+  margin-inline: auto;
+  table-layout: fixed;
+}
+
+.att-lesson-table th:first-child,
+.att-lesson-table td:first-child {
+  width: 160px;
+}
+
+.att-staff-lesson-table {
+  max-width: 1100px;
+  min-width: 860px;
+}
+
+.att-staff-lesson-table thead tr:first-child > th:nth-last-child(3),
+.att-staff-lesson-table tbody td:nth-last-child(3) {
+  width: 104px;
+}
+
+.att-staff-lesson-table thead tr:first-child > th:nth-last-child(2),
+.att-staff-lesson-table tbody td:nth-last-child(2) {
+  width: 104px;
+}
+
+.att-staff-lesson-table thead tr:first-child > th:last-child,
+.att-staff-lesson-table tbody td:last-child {
+  width: 172px;
+}
+
+.att-th-time {
+  font-size: 0.76rem !important;
+  color: var(--accent-strong) !important;
+  background: color-mix(in srgb, var(--accent-soft) 55%, var(--paper)) !important;
+  padding: 6px 3px !important;
+  white-space: nowrap !important;
+}
+
+.att-th-subject {
+  background: color-mix(in srgb, var(--accent-soft) 65%, var(--paper)) !important;
+  padding: 4px 3px !important;
+}
+
+.att-subj-code {
+  display: inline-block;
+  max-width: 100%;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--paper);
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--line));
+  color: var(--accent-strong);
+  font-size: 0.75rem;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.att-student-massar {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.72rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.att-lesson-status {
+  max-width: 100%;
+  padding: 2px 1px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.2;
+  transition: all 0.14s ease;
+}
+
+.att-lesson-status.is-present {
+  background: transparent;
+  color: #15803d;
+}
+
+.att-lesson-status.is-present:hover {
+  background: transparent;
+  color: #166534;
+}
+
+.att-lesson-status.is-unjustified {
+  background: transparent;
+  border: 0;
+  color: #b91c1c;
+}
+
+.att-lesson-status.is-justified {
+  background: transparent;
+  border: 0;
+  color: #15803d;
+}
+
+.att-lesson-status.is-late {
+  background: transparent;
+  border: 0;
+  color: #b45309;
+}
+
+.att-table .staff-badge {
+  padding: 2px 8px;
+  font-size: 0.74rem;
+}
+
+.att-action-pills {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.att-dossier {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.att-dossier-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--paper), color-mix(in srgb, var(--accent-soft) 42%, var(--paper)));
+}
+
+.att-dossier-header h3 {
+  margin: 3px 0 0;
+  font-size: 1.05rem;
+}
+
+.att-dossier-month {
+  color: var(--accent-strong);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.att-dossier-totals {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.att-dossier-totals div {
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface-muted);
+  text-align: center;
+}
+
+.att-dossier-totals span {
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.25;
+}
+
+.att-dossier-totals strong {
+  color: var(--ink);
+  font-size: 1.1rem;
+}
+
+.att-dossier-table {
+  min-width: 760px;
+}
+
+.att-pill-btn {
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.14s ease;
+}
+
+.att-pill-btn:hover {
+  background: var(--hover-bg);
+}
+
+.att-pill-btn.is-unjustified:hover {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #b91c1c;
+}
+
+.att-pill-btn.is-justified:hover {
+  background: #dcfce7;
+  border-color: #86efac;
+  color: #15803d;
+}
+
+.att-pill-btn.is-late:hover {
+  background: #fef3c7;
+  border-color: #fcd34d;
+  color: #b45309;
+}
+
+.att-pill-btn.is-clear {
+  color: var(--danger-text);
+  border-color: #fecaca;
+}
+
+.att-lesson-status:focus-visible,
+.att-pill-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .att-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .att-dossier-totals {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .att-kpis {
+    grid-template-columns: 1fr;
+  }
+
+  .att-dossier-header {
+    align-items: flex-start;
+  }
+
+  .att-dossier-totals {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .att-card {
+    padding: 10px;
+  }
+
+  .att-table {
+    font-size: 0.76rem;
+  }
+
+  .att-table th {
+    padding: 6px 4px;
+    font-size: 0.7rem;
+  }
+
+  .att-table td {
+    padding: 5px 4px;
+  }
+
+  .att-lesson-table,
+  .att-staff-lesson-table {
+    min-width: 680px;
+  }
+
+  .att-lesson-table th:first-child,
+  .att-lesson-table td:first-child {
+    width: 130px;
+  }
+
+  .att-staff-lesson-table thead tr:first-child > th:last-child,
+  .att-staff-lesson-table tbody td:last-child {
+    width: 150px;
+  }
+}
