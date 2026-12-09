@@ -17,8 +17,30 @@ export default function Topbar({
 }) {
   const [search, setSearch] = useState('')
   const titles = {
-    ar: { overview: 'نظرة عامة', students: 'التلاميذ', finance: 'المالية والأداءات', settings: 'الإعدادات' },
-    fr: { overview: 'Vue d’ensemble', students: 'Élèves', finance: 'Finances et paiements', settings: 'Paramètres' },
+    ar: {
+      overview: 'نظرة عامة',
+      students: 'التلاميذ',
+      staff: 'الموظفون',
+      timetables: 'جداول الحصص',
+      attendance: 'الحضور والغياب',
+      'attendance-students': 'حضور التلاميذ',
+      'attendance-teachers': 'حضور الأساتذة',
+      'attendance-staff': 'حضور الموظفين',
+      finance: 'المالية والأداءات',
+      settings: 'الإعدادات',
+    },
+    fr: {
+      overview: 'Vue d’ensemble',
+      students: 'Élèves',
+      staff: 'Personnel',
+      timetables: 'Emplois du temps',
+      attendance: 'Présence et absences',
+      'attendance-students': 'Présence des élèves',
+      'attendance-teachers': 'Présence des enseignants',
+      'attendance-staff': 'Présence du personnel',
+      finance: 'Finances et paiements',
+      settings: 'Paramètres',
+    },
   }
   const currentTitle = (isAr ? titles.ar : titles.fr)[activeNav]
 
