@@ -966,3 +966,142 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Visual refinement: bring staff management in line with the dashboard. */
+.staff-page {
+  max-width: 1440px;
+  margin-inline: auto;
+  gap: 16px;
+  padding: 24px clamp(20px, 2.8vw, 40px) 40px;
+}
+
+.staff-header {
+  position: relative;
+  overflow: hidden;
+  min-height: 86px;
+  padding: 18px 22px;
+  border-color: color-mix(in srgb, var(--accent) 17%, var(--line));
+  border-radius: var(--radius-panel);
+  background: linear-gradient(112deg,
+    color-mix(in srgb, var(--accent-soft) 72%, var(--paper)) 0%,
+    var(--paper) 72%);
+  box-shadow: var(--shadow-card);
+}
+
+.staff-header::after {
+  content: "";
+  position: absolute;
+  width: 154px;
+  height: 154px;
+  inset-inline-end: 19%;
+  inset-block-start: -108px;
+  border: 20px solid color-mix(in srgb, var(--accent) 6%, transparent);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.staff-header > * {
+  position: relative;
+  z-index: 1;
+}
+
+.staff-header h1 {
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  letter-spacing: -.025em;
+}
+
+.staff-summary-tile,
+.staff-kpi-card,
+.staff-card,
+.staff-form-card {
+  border-color: color-mix(in srgb, var(--ink) 7%, var(--line));
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.staff-summary-tile,
+.staff-kpi-card {
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+
+.staff-summary-tile:hover,
+.staff-kpi-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 24%, var(--line));
+  box-shadow: var(--shadow-card-hover);
+}
+
+.staff-toolbar {
+  border-color: var(--line);
+  border-radius: var(--radius-card);
+  background: color-mix(in srgb, var(--surface-muted) 72%, var(--paper));
+}
+
+.staff-table-wrap {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.staff-table thead th {
+  background: color-mix(in srgb, var(--accent-soft) 54%, var(--surface-muted));
+}
+
+.staff-tabs {
+  border-bottom-color: var(--line);
+}
+
+.staff-tab-btn {
+  transition: color .16s ease, background-color .16s ease, border-color .16s ease;
+}
+
+.staff-btn-primary,
+.staff-btn-secondary,
+.staff-btn-ghost {
+  border-radius: var(--radius-control);
+}
+
+.staff-form-card {
+  border-radius: var(--radius-panel);
+}
+
+.staff-form-grid input:focus,
+.staff-form-grid select:focus,
+.staff-form-grid textarea:focus {
+  outline: 0;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+@media (max-width: 760px) {
+  .staff-page {
+    padding: 18px 14px 32px;
+    gap: 13px;
+  }
+  .staff-header {
+    padding: 16px;
+    border-radius: var(--radius-card);
+  }
+  .staff-header-actions {
+    width: 100%;
+  }
+  .staff-header-actions > button {
+    flex: 1 1 auto;
+  }
+}
+
+@media print {
+  .staff-page {
+    max-width: none;
+    padding: 0;
+  }
+  .staff-header {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .staff-header::after {
+    display: none;
+  }
+}
+
