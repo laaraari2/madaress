@@ -980,7 +980,7 @@ export default function Finance({ locale }) {
                       <td dir="ltr"><strong>{formatMoney(p.amountPaid)} {t.currency}</strong></td>
                       <td className="no-print">
                         <div className="pay-row-actions">
-                          <button type="button" onClick={() => triggerReceiptPrint(p)}>{t.print}</button>
+                          <button type="button" title={t.print} aria-label={t.print} onClick={() => triggerReceiptPrint(p)}><Icon name="print" size={17} /></button>
                           <button type="button" className="is-delete" title={t.delete} aria-label={t.delete} onClick={() => handleDeletePayment(p)}><Icon name="trash" size={17} /></button>
                         </div>
                       </td>
